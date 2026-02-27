@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Doradla Sudheer Babu - Senior Automation Engineer | AI-Driven Testing Expert with 7+ years experience in Selenium, Java, Playwright & Test Automation">
+    <title>Doradla Sudheer Babu | Senior Automation & AI Testing Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Particle Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>Sudheer D<span class="logo-bracket"> /&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#ai-testing" class="nav-link">AI in Testing</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-in">
+                <i class="fas fa-robot"></i> AI-Powered Quality Engineering
+            </div>
+            <h1 class="hero-title animate-fade-in-up">
+                <span class="hero-greeting">Hello, I'm</span>
+                <span class="hero-name">Doradla Sudheer Babu</span>
+                <span class="hero-role" id="typedRole"></span>
+            </h1>
+            <p class="hero-description animate-fade-in-up delay-1">
+                Senior Automation Engineer with <strong>7+ years</strong> of experience architecting intelligent
+                test solutions across <strong>Banking, ERP & Retail</strong> systems. Pioneering the integration of
+                <strong>AI & Machine Learning</strong> into everyday testing workflows.
+            </p>
+            <div class="hero-stats animate-fade-in-up delay-2">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="7">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="18">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Major Projects</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Certifications</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="4">0</span>
+                    <span class="stat-label">Languages Spoken</span>
+                </div>
+            </div>
+            <div class="hero-cta animate-fade-in-up delay-3">
+                <a href="#ai-testing" class="btn btn-primary">
+                    <i class="fas fa-brain"></i> Explore AI in Testing
+                </a>
+                <a href="#experience" class="btn btn-outline">
+                    <i class="fas fa-briefcase"></i> View Experience
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-user-tie"></i> About Me</span>
+                <h2 class="section-title">Professional Summary</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-col">
+                    <div class="about-image-wrapper">
+                        <img src="profile_avatar.png" alt="Doradla Sudheer Babu" class="about-image">
+                        <div class="about-image-border"></div>
+                        <div class="about-image-glow"></div>
+                    </div>
+                    <div class="about-info-cards">
+                        <div class="info-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <span class="info-label">Education</span>
+                                <span class="info-value">IIT (BHU) Varanasi, 2014</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-building"></i>
+                            <div>
+                                <span class="info-label">Current Organization</span>
+                                <span class="info-value">Capgemini</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-language"></i>
+                            <div>
+                                <span class="info-label">Languages</span>
+                                <span class="info-value">English, Spanish, Telugu, Hindi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content-col">
+                    <p class="about-text">
+                        I am a <strong>Senior Automation Engineer</strong> with 7+ years of progressive experience in
+                        architecting and executing automation solutions across <strong>Banking, ERP, and Retail</strong>
+                        systems.
+                        I specialize in <strong>Selenium, Java, TestNG, Playwright, and Appium</strong> with strong
+                        expertise
+                        in building <strong>Hybrid, Data Driven and POM based frameworks</strong>.
+                    </p>
+                    <p class="about-text">
+                        I demonstrate strong leadership through <strong>mentoring teams</strong>, guiding mobile and
+                        cloud
+                        test environment setup, and implementing best QA practices aligned with
+                        <strong>SDLC/STLC</strong>.
+                        Currently, I am pioneering the integration of <strong>AI and Generative AI</strong> into daily
+                        testing workflows to transform how QA teams operate.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-check-circle"></i></div>
+                            <span>Objective & Adaptive Problem Solver</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-check-circle"></i></div>
+                            <span>Persistent & Committed Under Pressure</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-check-circle"></i></div>
+                            <span>Reliable, Punctual & Goal Driven</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-check-circle"></i></div>
+                            <span>Team Leader & Mentor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI in Testing Section (MAIN FOCUS) -->
+    <section class="section ai-testing" id="ai-testing">
+        <div class="ai-bg-overlay"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-brain"></i> Core Focus Area</span>
+                <h2 class="section-title">AI Implementation in Daily Testing</h2>
+                <p class="section-subtitle">Transforming Quality Assurance with Artificial Intelligence & Automation
+                    Intelligence</p>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- AI Vision Statement -->
+            <div class="ai-vision-card">
+                <div class="ai-vision-icon">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <div class="ai-vision-content">
+                    <h3>My Vision for AI-Driven Testing</h3>
+                    <p>
+                        In the rapidly evolving landscape of software quality, <strong>AI is not a luxury — it's a
+                            necessity</strong>.
+                        I believe that every QA engineer should master AI tools to stay relevant and deliver 10x value.
+                        My mission is to integrate intelligent automation into every phase of the testing lifecycle —
+                        from
+                        <strong>test planning</strong> and <strong>case generation</strong> to
+                        <strong>execution</strong>,
+                        <strong>defect prediction</strong>, and <strong>reporting</strong>.
+                    </p>
+                </div>
+            </div>
+
+            <!-- AI Use Cases Grid -->
+            <div class="ai-grid">
+                <div class="ai-card" data-aos="fade-up">
+                    <div class="ai-card-icon">
+                        <i class="fas fa-file-code"></i>
+                    </div>
+                    <h3 class="ai-card-title">AI-Powered Test Case Generation</h3>
+                    <p class="ai-card-text">
+                        Using <strong>Generative AI (ChatGPT, Copilot)</strong> to analyze requirements documents and
+                        automatically generate comprehensive test cases — covering positive, negative, boundary, and
+                        edge-case scenarios in seconds instead of hours.
+                    </p>
+                    <div class="ai-card-tags">
+                        <span class="ai-tag">ChatGPT</span>
+                        <span class="ai-tag">Copilot</span>
+                        <span class="ai-tag">Prompt Engineering</span>
+                    </div>
+                </div>
+
+                <div class="ai-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="ai-card-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="ai-card-title">AI-Assisted Script Development</h3>
+                    <p class="ai-card-text">
+                        Leveraging AI coding assistants to generate <strong>Selenium/Java automation scripts</strong>,
+                        optimize page object models, auto-generate locators, and refactor existing test frameworks
+                        with improved design patterns — reducing development time by 40-60%.
+                    </p>
+                    <div class="ai-card-tags">
+                        <span class="ai-tag">Selenium</span>
+                        <span class="ai-tag">Java</span>
+                        <span class="ai-tag">AI Code Gen</span>
+                    </div>
+                </div>
+
+                <div class="ai-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="ai-card-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <h3 class="ai-card-title">Intelligent Defect Analysis</h3>
+                    <p class="ai-card-text">
+                        Applying AI to analyze <strong>test execution logs</strong>, classify failures automatically
+                        (environment vs. product defects), predict defect-prone areas using historical data, and
+                        generate smart bug reports with root cause suggestions.
+                    </p>
+                    <div class="ai-card-tags">
+                        <span class="ai-tag">Log Analysis</span>
+                        <span class="ai-tag">ML Prediction</span>
+                        <span class="ai-tag">Smart Reporting</span>
+                    </div>
+                </div>
+
+                <div class="ai-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="ai-card-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="ai-card-title">Visual AI & UI Validation</h3>
+                    <p class="ai-card-text">
+                        Implementing <strong>Visual AI testing</strong> tools to automatically detect visual
+                        regressions,
+                        layout shifts, and cross-browser rendering differences — going beyond functional checks to
+                        deliver
+                        pixel-perfect quality across devices.
+                    </p>
+                    <div class="ai-card-tags">
+                        <span class="ai-tag">Visual Regression</span>
+                        <span class="ai-tag">Cross-Browser</span>
+                        <span class="ai-tag">Applitools</span>
+                    </div>
+                </div>
+
+                <div class="ai-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="ai-card-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3 class="ai-card-title">Smart Test Data Generation</h3>
+                    <p class="ai-card-text">
+                        Using <strong>GenRocket</strong> and AI-based data synthesis to generate realistic,
+                        compliant test data at scale — covering diverse personas, edge cases, and
+                        data combinations that manual approaches miss.
+                    </p>
+                    <div class="ai-card-tags">
+                        <span class="ai-tag">GenRocket</span>
+                        <span class="ai-tag">Data Synthesis</span>
+                        <span class="ai-tag">AI Data</span>
+                    </div>
+                </div>
+
+                <div class="ai-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="ai-card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="ai-card-title">AI-Driven Test Optimization</h3>
+                    <p class="ai-card-text">
+                        Utilizing AI algorithms to <strong>prioritize test suites</strong> based on code change
+                        analysis,
+                        risk scores, and historical failure patterns — enabling smarter regression runs that catch more
+                        bugs in less execution time.
+                    </p>
+                    <div class="ai-card-tags">
+                        <span class="ai-tag">Test Prioritization</span>
+                        <span class="ai-tag">Risk Analysis</span>
+                        <span class="ai-tag">CI/CD</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Daily Workflow -->
+            <div class="ai-workflow">
+                <h3 class="ai-workflow-title">
+                    <i class="fas fa-project-diagram"></i> My AI-Integrated Daily Testing Workflow
+                </h3>
+                <div class="workflow-timeline">
+                    <div class="workflow-step">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h4>Requirement Analysis with AI</h4>
+                            <p>Feed user stories & requirements into AI to extract test scenarios, identify edge cases,
+                                and generate acceptance criteria automatically.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h4>AI-Generated Test Cases & Scripts</h4>
+                            <p>Use Gen AI prompts to produce structured test cases and Selenium/Java automation scripts
+                                aligned with POM and Data Driven frameworks.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h4>Smart Test Data Preparation</h4>
+                            <p>Generate synthetic test data using GenRocket and AI models, ensuring coverage of all
+                                boundary conditions and data combinations.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h4>Intelligent Execution & Monitoring</h4>
+                            <p>Run prioritized regression suites with AI-optimized test selection. Monitor execution
+                                with real-time anomaly detection on LambdaTest cloud.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">05</div>
+                        <div class="step-content">
+                            <h4>AI-Powered Reporting & Insights</h4>
+                            <p>Generate intelligent reports with auto-classified failures, trend analysis, defect
+                                predictions, and actionable recommendations for the development team.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Impact Metrics -->
+            <div class="ai-impact">
+                <h3 class="ai-impact-title"><i class="fas fa-rocket"></i> Impact of AI on My Testing Productivity</h3>
+                <div class="impact-grid">
+                    <div class="impact-card">
+                        <div class="impact-value">60%</div>
+                        <div class="impact-label">Faster Test Case Creation</div>
+                        <div class="impact-bar">
+                            <div class="impact-fill" data-width="60"></div>
+                        </div>
+                    </div>
+                    <div class="impact-card">
+                        <div class="impact-value">40%</div>
+                        <div class="impact-label">Reduced Script Development Time</div>
+                        <div class="impact-bar">
+                            <div class="impact-fill" data-width="40"></div>
+                        </div>
+                    </div>
+                    <div class="impact-card">
+                        <div class="impact-value">50%</div>
+                        <div class="impact-label">Improved Defect Detection</div>
+                        <div class="impact-bar">
+                            <div class="impact-fill" data-width="50"></div>
+                        </div>
+                    </div>
+                    <div class="impact-card">
+                        <div class="impact-value">70%</div>
+                        <div class="impact-label">Smarter Test Data Coverage</div>
+                        <div class="impact-bar">
+                            <div class="impact-fill" data-width="70"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-cogs"></i> Technical Arsenal</span>
+                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Testing Frameworks</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-name">Selenium WebDriver</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">TestNG</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">Cucumber (BDD)</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">Appium</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">Playwright</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="78"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-name">Core Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="93"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">SQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">JavaScript / TypeScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">XML</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <i class="fas fa-cloud"></i>
+                        <h3>Cloud & Tools</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-name">LambdaTest</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">Katalon Studio</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="82"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">Git / GitHub</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">Jira / ALM</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">GenRocket</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <i class="fas fa-brain"></i>
+                        <h3>AI & Methodologies</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-name">Generative AI in Testing</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">POM Framework Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">Data Driven / Hybrid Frameworks</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name">SDLC / STLC / Agile</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="90"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-briefcase"></i> Career Journey</span>
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <!-- Project 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div class="timeline-meta">
+                                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> March 2024 &mdash;
+                                    Present</span>
+                                <span class="timeline-badge current">Current</span>
+                            </div>
+                            <h3 class="timeline-title">OPTIMUS &mdash; Banorte Banking</h3>
+                            <span class="timeline-role"><i class="fas fa-user-shield"></i> Consultant — Capgemini</span>
+                        </div>
+                        <div class="timeline-body">
+                            <p class="timeline-desc">
+                                Working on Mexico's 2nd largest bank — <strong>Banorte</strong>, delivering UI and
+                                mobile testing solutions
+                                across the banking domain for account processing workflows.
+                            </p>
+                            <div class="timeline-responsibilities">
+                                <h4><i class="fas fa-tasks"></i> Key Responsibilities</h4>
+                                <ul>
+                                    <li>Developed automation test scripts in <strong>Selenium WebDriver + Java</strong>
+                                        using Data Driven framework design patterns</li>
+                                    <li>Performing regression testing on <strong>Creditos LOB</strong> &mdash; bank's
+                                        account processing website for new customers</li>
+                                    <li>Successfully set up <strong>mobile testing environment</strong> using Android
+                                        Studio for Público Portal</li>
+                                    <li>Prepared XML & Excel-based test data with <strong>Apache POI</strong> and object
+                                        repositories</li>
+                                    <li>Validated end-to-end UI behaviour for customer onboarding workflows</li>
+                                </ul>
+                            </div>
+                            <div class="timeline-tech">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">Selenium</span>
+                                <span class="tech-tag">TestNG</span>
+                                <span class="tech-tag">IntelliJ</span>
+                                <span class="tech-tag">Android Studio</span>
+                                <span class="tech-tag">ALM</span>
+                                <span class="tech-tag">Jira</span>
+                                <span class="tech-tag">Git</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div class="timeline-meta">
+                                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> April 2021 &mdash; Feb
+                                    2025</span>
+                            </div>
+                            <h3 class="timeline-title">Focus 8 — Finance & Inventory ERP</h3>
+                            <span class="timeline-role"><i class="fas fa-user-cog"></i> Senior Automation Test Engineer
+                                — Focus Softnet</span>
+                        </div>
+                        <div class="timeline-body">
+                            <p class="timeline-desc">
+                                Worked on <strong>Focus 8</strong> — an Enterprise Resource Planning (ERP) package
+                                integrating planning,
+                                manufacturing, finance, sales, inventory, CRM, marketing & HR modules.
+                            </p>
+                            <div class="timeline-responsibilities">
+                                <h4><i class="fas fa-tasks"></i> Key Responsibilities</h4>
+                                <ul>
+                                    <li>Developed Automation Test Scripts in <strong>Selenium WebDriver + Java</strong>
+                                        using Data Driven framework</li>
+                                    <li>Designed test cases using <strong>Hybrid, Modular, and Data Driven
+                                            frameworks</strong></li>
+                                    <li>Created XML & Excel based data collections and element locators using object
+                                        repository</li>
+                                    <li>Integrated <strong>Apache POI</strong> for data-driven test execution</li>
+                                </ul>
+                            </div>
+                            <div class="timeline-tech">
+                                <span class="tech-tag">Selenium</span>
+                                <span class="tech-tag">Core Java</span>
+                                <span class="tech-tag">TestNG</span>
+                                <span class="tech-tag">Maven</span>
+                                <span class="tech-tag">Git</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div class="timeline-meta">
+                                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> July 2019 &mdash; March
+                                    2021</span>
+                            </div>
+                            <h3 class="timeline-title">Focus POS — Point of Sale Retail</h3>
+                            <span class="timeline-role"><i class="fas fa-user-check"></i> Automation Test Engineer —
+                                Focus Softnet</span>
+                        </div>
+                        <div class="timeline-body">
+                            <p class="timeline-desc">
+                                Worked on <strong>Focus POS</strong> — a revolutionary retail management product that
+                                unifies all aspects
+                                of retail business, automating financial transactions and operational processes with
+                                multilingual support.
+                            </p>
+                            <div class="timeline-responsibilities">
+                                <h4><i class="fas fa-tasks"></i> Key Responsibilities</h4>
+                                <ul>
+                                    <li>Analyzed requirements and designed comprehensive <strong>test cases and
+                                            conditions</strong></li>
+                                    <li>Reviewed test objectives, cases & procedures ensuring <strong>conformance to
+                                            business requirements</strong></li>
+                                    <li>Built automation test suites covering <strong>financial transactions & inventory
+                                            control</strong></li>
+                                </ul>
+                            </div>
+                            <div class="timeline-tech">
+                                <span class="tech-tag">Selenium</span>
+                                <span class="tech-tag">Core Java</span>
+                                <span class="tech-tag">TestNG</span>
+                                <span class="tech-tag">Maven</span>
+                                <span class="tech-tag">Git</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Training -->
+    <section class="section certifications" id="certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-award"></i> Achievements</span>
+                <h2 class="section-title">Certifications & Training</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-robot"></i></div>
+                    <h4>Generative AI Bullseye Challenge</h4>
+                    <p>Certified in completing the Generative AI Bullseye challenge</p>
+                    <span class="cert-badge">AI & Innovation</span>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h4>QA Automation Engineer — Level 1 & 2</h4>
+                    <p>QE&T Ocean Program Certification</p>
+                    <span class="cert-badge">QA Excellence</span>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-cloud"></i></div>
+                    <h4>LambdaTest Certification</h4>
+                    <p>Secured <strong>6th position across Capgemini</strong> in the final assessment</p>
+                    <span class="cert-badge">Cloud Testing</span>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fab fa-java"></i></div>
+                    <h4>HackerRank — Java</h4>
+                    <p>Certification in Java conducted during professional training</p>
+                    <span class="cert-badge">Programming</span>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-atom"></i></div>
+                    <h4>Selenium — Capgemini NEXT (Degreed)</h4>
+                    <p>Advanced Selenium certification from the Capgemini NEXT platform</p>
+                    <span class="cert-badge">Automation</span>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-database"></i></div>
+                    <h4>GenRocket Certification</h4>
+                    <p>Certified in GenRocket synthetic test data generation platform</p>
+                    <span class="cert-badge">Test Data</span>
+                </div>
+            </div>
+
+            <!-- Training Highlights -->
+            <div class="training-section">
+                <h3 class="training-title"><i class="fas fa-chalkboard-teacher"></i> Training & Leadership</h3>
+                <div class="training-grid">
+                    <div class="training-item">
+                        <i class="fas fa-star"></i>
+                        <span>Completed Capgemini Training in Automation Testing (Selenium + Java)</span>
+                    </div>
+                    <div class="training-item">
+                        <i class="fas fa-star"></i>
+                        <span>Completed Udemy training on JMeter, GitHub & Katalon Studio</span>
+                    </div>
+                    <div class="training-item">
+                        <i class="fas fa-star"></i>
+                        <span>Led, trained, and guided the team in mobile environment setup — resulting in successful
+                            project delivery</span>
+                    </div>
+                    <div class="training-item">
+                        <i class="fas fa-star"></i>
+                        <span>Trained the team on GenRocket Tool for AI-powered test data generation</span>
+                    </div>
+                    <div class="training-item">
+                        <i class="fas fa-star"></i>
+                        <span>Develop and implement training programs for onboarding new employees</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-envelope"></i> Get in Touch</span>
+                <h2 class="section-title">Let's Connect</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Location</h4>
+                        <p>India</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-building"></i>
+                        <h4>Organization</h4>
+                        <p>Capgemini</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4>Education</h4>
+                        <p>IIT (BHU) Varanasi — 2014</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>Doradla Sudheer Babu<span class="logo-bracket"> /&gt;</span>
+                </div>
+                <p class="footer-tagline">Senior Automation Engineer | AI-Driven Quality Advocate</p>
+                <div class="footer-orgs">
+                    <span><i class="fas fa-building"></i> Capgemini</span>
+                    <span><i class="fas fa-building"></i> Focus Softnet</span>
+                </div>
+                <div class="footer-line"></div>
+                <p class="footer-copy">&copy; 2026 Doradla Sudheer Babu. Crafted with Passion for Quality.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
